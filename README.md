@@ -32,30 +32,30 @@ Total: **85,194** lines of code across **400** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,223 · **Forks**: 703 · **Open issues**: 27 · **Contributors**: 86
+- **Stars**: 1,223 · **Forks**: 704 · **Open issues**: 27 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 249 · **Open PRs**: 414 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 665
+- **Releases**: 0 · **Merged PRs**: 249 · **Open PRs**: 417 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 665
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 6 | 49 | 0 | 5 | 6 |
-| last60d | 2026-10-03 | 0 | 23 | 84 | 0 | 6 | 23 |
-| 90d | 2026-09-03 | 0 | 52 | 110 | 0 | 7 | 62 |
-| last180d | 2026-06-05 | 0 | 127 | 213 | 1 | 8 | 241 |
-| 360d | 2025-12-07 | 0 | 249 | 414 | 2 | 25 | 489 |
-| last720d | 2024-12-12 | 0 | 249 | 414 | 2 | 25 | 665 |
+| 30d | 2026-11-04 | 0 | 5 | 50 | 0 | 3 | 6 |
+| last60d | 2026-10-05 | 0 | 23 | 84 | 0 | 6 | 23 |
+| 90d | 2026-09-05 | 0 | 50 | 112 | 0 | 7 | 62 |
+| last180d | 2026-06-07 | 0 | 126 | 216 | 1 | 8 | 241 |
+| 360d | 2025-12-09 | 0 | 249 | 417 | 2 | 25 | 489 |
+| last720d | 2024-12-14 | 0 | 249 | 417 | 2 | 25 | 665 |
 
 ## Distribution status
 
-Reported by **3** distros on [repology.org](https://repology.org/project/skills). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+Reported by **4** distros on [repology.org](https://repology.org/project/skills). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `1.9.1` | ✅ latest |
+| Homebrew | `1.10.0` | ✅ latest |
 | Nix unstable | `1.8.1` | ⚠️ outdated |
 
 ## Improve this data
@@ -67,4 +67,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:32:28Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T00:57:18Z._
