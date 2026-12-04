@@ -1,7 +1,7 @@
 - repo: homebrew
   srcname: skills
   visiblename: skills
-  version: 1.9.1
+  version: 1.10.0
   origversion: null
   status: newest
   summary: Open agent skills ecosystem
@@ -9,6 +9,17 @@
   srcname: skills
   visiblename: skills
   version: 1.5.7
+  origversion: null
+  status: outdated
+  summary: The open agent skills tool
+  maintainers:
+    - wentworth@outlook.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: skills
+  visiblename: skills
+  version: 1.8.1
   origversion: null
   status: outdated
   summary: The open agent skills tool
