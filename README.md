@@ -14,15 +14,15 @@ x install skills
 
 ## Code insight
 
-Total: **85,194** lines of code across **400** files in the top 5 languages.
+Total: **85,224** lines of code across **402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 59,191 | 0 | 0 | 220 |
+| Json | 59,216 | 0 | 0 | 221 |
 | JavaScript | 15,212 | 1,819 | 1,204 | 46 |
 | Sh | 5,130 | 625 | 743 | 86 |
 | Python | 2,248 | 70 | 383 | 14 |
-| Svg | 1,256 | 19 | 5 | 34 |
+| Svg | 1,261 | 19 | 5 | 35 |
 
 ## Source
 
@@ -32,22 +32,31 @@ Total: **85,194** lines of code across **400** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,223 · **Forks**: 710 · **Open issues**: 27 · **Contributors**: 86
+- **Stars**: 1,223 · **Forks**: 713 · **Open issues**: 27 · **Contributors**: 87
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 249 · **Open PRs**: 425 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 665
+- **Releases**: 0 · **Merged PRs**: 251 · **Open PRs**: 429 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 667
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 5 | 58 | 0 | 2 | 4 |
-| last60d | 2026-10-07 | 0 | 23 | 91 | 0 | 5 | 18 |
-| 90d | 2026-09-07 | 0 | 50 | 120 | 0 | 6 | 52 |
-| last180d | 2026-06-09 | 0 | 124 | 223 | 1 | 8 | 235 |
-| 360d | 2025-12-11 | 0 | 249 | 425 | 2 | 25 | 489 |
-| last720d | 2024-12-16 | 0 | 249 | 425 | 2 | 25 | 665 |
+| 30d | 2026-11-08 | 0 | 5 | 59 | 0 | 1 | 6 |
+| last60d | 2026-10-09 | 0 | 25 | 92 | 0 | 5 | 20 |
+| 90d | 2026-09-09 | 0 | 50 | 122 | 0 | 6 | 54 |
+| last180d | 2026-06-11 | 0 | 124 | 223 | 1 | 8 | 237 |
+| 360d | 2025-12-13 | 0 | 251 | 429 | 2 | 25 | 491 |
+| last720d | 2024-12-18 | 0 | 251 | 429 | 2 | 25 | 667 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/skills). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.10.1` | ✅ latest |
+| Nix unstable | `1.8.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -58,4 +67,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:14:33Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:39:42Z._
