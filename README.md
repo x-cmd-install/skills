@@ -32,22 +32,22 @@ Total: **85,250** lines of code across **403** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,224 · **Forks**: 724 · **Open issues**: 27 · **Contributors**: 90
+- **Stars**: 1,224 · **Forks**: 726 · **Open issues**: 27 · **Contributors**: 90
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 256 · **Open PRs**: 445 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 669
+- **Releases**: 0 · **Merged PRs**: 256 · **Open PRs**: 449 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 669
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 6 | 67 | 0 | 0 | 6 |
-| last60d | 2026-10-14 | 0 | 19 | 104 | 0 | 5 | 17 |
-| 90d | 2026-09-14 | 0 | 50 | 134 | 0 | 6 | 40 |
-| last180d | 2026-06-16 | 0 | 125 | 233 | 1 | 8 | 219 |
-| 360d | 2025-12-18 | 0 | 256 | 445 | 2 | 25 | 493 |
-| last720d | 2024-12-23 | 0 | 256 | 445 | 2 | 25 | 669 |
+| 30d | 2026-11-14 | 0 | 5 | 67 | 0 | 0 | 6 |
+| last60d | 2026-10-15 | 0 | 17 | 106 | 0 | 5 | 17 |
+| 90d | 2026-09-15 | 0 | 50 | 138 | 0 | 6 | 40 |
+| last180d | 2026-06-17 | 0 | 123 | 234 | 1 | 8 | 219 |
+| 360d | 2025-12-19 | 0 | 256 | 449 | 2 | 25 | 493 |
+| last720d | 2024-12-24 | 0 | 256 | 449 | 2 | 25 | 669 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:10:51Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:51:47Z._
