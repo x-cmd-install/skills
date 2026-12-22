@@ -32,22 +32,31 @@ Total: **85,273** lines of code across **405** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,226 · **Forks**: 730 · **Open issues**: 27 · **Contributors**: 90
+- **Stars**: 1,226 · **Forks**: 731 · **Open issues**: 27 · **Contributors**: 90
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 259 · **Open PRs**: 450 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 672
+- **Releases**: 0 · **Merged PRs**: 259 · **Open PRs**: 451 · **Closed issues**: 2 · **Open issues**: 25 · **Commits**: 672
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 6 | 61 | 0 | 0 | 9 |
-| last60d | 2026-10-22 | 0 | 15 | 96 | 0 | 5 | 17 |
-| 90d | 2026-09-22 | 0 | 39 | 128 | 0 | 6 | 39 |
-| last180d | 2026-06-24 | 0 | 117 | 230 | 1 | 8 | 191 |
-| 360d | 2025-12-26 | 0 | 259 | 450 | 2 | 25 | 496 |
-| last720d | 2024-12-31 | 0 | 259 | 450 | 2 | 25 | 672 |
+| 30d | 2026-11-22 | 0 | 6 | 64 | 0 | 0 | 9 |
+| last60d | 2026-10-23 | 0 | 14 | 98 | 0 | 5 | 17 |
+| 90d | 2026-09-23 | 0 | 39 | 130 | 0 | 6 | 39 |
+| last180d | 2026-06-25 | 0 | 115 | 230 | 1 | 8 | 191 |
+| 360d | 2025-12-27 | 0 | 259 | 451 | 2 | 25 | 496 |
+| last720d | 2025-01-01 | 0 | 259 | 451 | 2 | 25 | 672 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/skills). **2** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.11.0` | ✅ latest |
+| Nix unstable | `1.11.0` | ✅ latest |
 
 ## Improve this data
 
@@ -58,4 +67,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:15:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:31:44Z._
