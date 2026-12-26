@@ -32,22 +32,31 @@ Total: **85,646** lines of code across **407** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,224 · **Forks**: 738 · **Open issues**: 28 · **Contributors**: 91
+- **Stars**: 1,224 · **Forks**: 738 · **Open issues**: 29 · **Contributors**: 91
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 262 · **Open PRs**: 459 · **Closed issues**: 2 · **Open issues**: 26 · **Commits**: 675
+- **Releases**: 0 · **Merged PRs**: 262 · **Open PRs**: 460 · **Closed issues**: 2 · **Open issues**: 27 · **Commits**: 675
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 8 | 68 | 0 | 1 | 12 |
-| last60d | 2026-10-26 | 0 | 16 | 101 | 0 | 6 | 20 |
-| 90d | 2026-09-26 | 0 | 41 | 136 | 0 | 7 | 42 |
-| last180d | 2026-06-28 | 0 | 117 | 237 | 1 | 9 | 194 |
-| 360d | 2025-12-30 | 0 | 262 | 459 | 2 | 26 | 499 |
-| last720d | 2025-01-04 | 0 | 262 | 459 | 2 | 26 | 675 |
+| 30d | 2026-11-26 | 0 | 8 | 67 | 0 | 2 | 12 |
+| last60d | 2026-10-27 | 0 | 16 | 102 | 0 | 7 | 20 |
+| 90d | 2026-09-27 | 0 | 41 | 136 | 0 | 8 | 42 |
+| last180d | 2026-06-29 | 0 | 116 | 234 | 1 | 10 | 194 |
+| 360d | 2025-12-31 | 0 | 262 | 460 | 2 | 27 | 499 |
+| last720d | 2025-01-05 | 0 | 262 | 460 | 2 | 27 | 675 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/skills). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.12.2` | ✅ latest |
+| Nix unstable | `1.11.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -58,4 +67,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:43:33Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:38:23Z._
