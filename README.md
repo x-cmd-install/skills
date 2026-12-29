@@ -14,13 +14,13 @@ x install skills
 
 ## Code insight
 
-Total: **86,194** lines of code across **413** files in the top 5 languages.
+Total: **87,316** lines of code across **424** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 59,558 | 0 | 0 | 227 |
-| JavaScript | 15,833 | 1,881 | 1,253 | 49 |
-| Sh | 5,130 | 625 | 743 | 86 |
+| Json | 59,870 | 0 | 0 | 235 |
+| JavaScript | 16,597 | 1,882 | 1,313 | 51 |
+| Sh | 5,176 | 627 | 745 | 87 |
 | Python | 2,248 | 70 | 383 | 14 |
 | Svg | 1,268 | 19 | 5 | 37 |
 
@@ -32,22 +32,22 @@ Total: **86,194** lines of code across **413** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,224 · **Forks**: 741 · **Open issues**: 30 · **Contributors**: 92
+- **Stars**: 1,225 · **Forks**: 747 · **Open issues**: 31 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 264 · **Open PRs**: 468 · **Closed issues**: 2 · **Open issues**: 28 · **Commits**: 677
+- **Releases**: 0 · **Merged PRs**: 267 · **Open PRs**: 473 · **Closed issues**: 2 · **Open issues**: 29 · **Commits**: 680
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 6 | 72 | 0 | 3 | 12 |
-| last60d | 2026-10-29 | 0 | 17 | 111 | 0 | 8 | 19 |
-| 90d | 2026-09-29 | 0 | 40 | 144 | 0 | 9 | 36 |
-| last180d | 2026-07-01 | 0 | 115 | 238 | 1 | 11 | 167 |
-| 360d | 2026-01-02 | 0 | 264 | 468 | 2 | 28 | 501 |
-| last720d | 2025-01-07 | 0 | 264 | 468 | 2 | 28 | 677 |
+| 30d | 2026-11-29 | 0 | 8 | 78 | 0 | 4 | 15 |
+| last60d | 2026-10-30 | 0 | 20 | 116 | 0 | 9 | 22 |
+| 90d | 2026-09-30 | 0 | 42 | 148 | 0 | 10 | 39 |
+| last180d | 2026-07-02 | 0 | 117 | 242 | 1 | 12 | 170 |
+| 360d | 2026-01-03 | 0 | 267 | 473 | 2 | 29 | 504 |
+| last720d | 2025-01-08 | 0 | 267 | 473 | 2 | 29 | 680 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for skills lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T05:58:44Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:49Z._
