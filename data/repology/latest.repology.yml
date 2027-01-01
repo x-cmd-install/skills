@@ -1,7 +1,7 @@
 - repo: homebrew
   srcname: skills
   visiblename: skills
-  version: 1.12.2
+  version: 1.13.1
   origversion: null
   status: newest
   summary: Open agent skills ecosystem
@@ -30,7 +30,7 @@
 - repo: nix_unstable
   srcname: skills
   visiblename: skills
-  version: 1.11.0
+  version: 1.12.2
   origversion: null
   status: outdated
   summary: The open agent skills tool
