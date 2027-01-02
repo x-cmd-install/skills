@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:31:43Z
+  collectedAt: 2027-01-02T05:52:58Z
 timeline:
   created: 2026-01-26
   lastCommit: 2026-12-31
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 1228
   watcher: 14
-  fork: 752
+  fork: 754
   release: 0
   contributor: 95
-  pullRequest: 888
+  pullRequest: 891
   issue: 30
 language:
   JavaScript: 925049
@@ -33,7 +33,7 @@ language:
 totalBytes: 1375099
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 14
     openPR: 76
@@ -41,15 +41,15 @@ recent:
     openIssue: 3
     commit: 21
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 25
-    openPR: 116
+    openPR: 117
     closedIssue: 0
-    openIssue: 8
+    openIssue: 6
     commit: 28
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 44
     openPR: 149
@@ -57,39 +57,39 @@ recent:
     openIssue: 9
     commit: 45
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 120
-    openPR: 244
+    mergedPR: 118
+    openPR: 245
     closedIssue: 1
     openIssue: 11
     commit: 176
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 273
-    openPR: 477
+    openPR: 479
     closedIssue: 2
     openIssue: 28
     commit: 510
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 273
-    openPR: 477
+    openPR: 479
     closedIssue: 2
     openIssue: 28
     commit: 686
 total:
   release: 0
   mergedPR: 273
-  openPR: 477
+  openPR: 479
   closedIssue: 2
   openIssue: 28
   commit: 686
 ---
 path: /home/runner/.x-repo/github.com/BankrBot/skills
-collectedAt: 2027-01-01T06:31:44Z
+collectedAt: 2027-01-02T05:52:59Z
 loc:
   Json:
     code: 59914

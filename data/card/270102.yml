@@ -1,0 +1,161 @@
+about:
+  description: "Bankr Skills equip builders with plug-and-play tools to build more powerful agents."
+  license: NOASSERTION
+  homepage: https://skills.bankr.bot/
+  head: e5841e7
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:52:58Z
+timeline:
+  created: 2026-01-26
+  lastCommit: 2026-12-31
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 1228
+  watcher: 14
+  fork: 754
+  release: 0
+  contributor: 95
+  pullRequest: 891
+  issue: 30
+language:
+  JavaScript: 925049
+  Shell: 218513
+  Python: 92232
+  HTML: 78841
+  CSS: 49521
+  TypeScript: 7849
+  PLpgSQL: 3094
+totalBytes: 1375099
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 0
+    mergedPR: 14
+    openPR: 76
+    closedIssue: 0
+    openIssue: 3
+    commit: 21
+  last60d:
+    since: 2026-11-03
+    release: 0
+    mergedPR: 25
+    openPR: 117
+    closedIssue: 0
+    openIssue: 6
+    commit: 28
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 44
+    openPR: 149
+    closedIssue: 0
+    openIssue: 9
+    commit: 45
+  last180d:
+    since: 2026-07-06
+    release: 0
+    mergedPR: 118
+    openPR: 245
+    closedIssue: 1
+    openIssue: 11
+    commit: 176
+  last360d:
+    since: 2026-01-07
+    release: 0
+    mergedPR: 273
+    openPR: 479
+    closedIssue: 2
+    openIssue: 28
+    commit: 510
+  last720d:
+    since: 2025-01-12
+    release: 0
+    mergedPR: 273
+    openPR: 479
+    closedIssue: 2
+    openIssue: 28
+    commit: 686
+total:
+  release: 0
+  mergedPR: 273
+  openPR: 479
+  closedIssue: 2
+  openIssue: 28
+  commit: 686
+---
+path: /home/runner/.x-repo/github.com/BankrBot/skills
+collectedAt: 2027-01-02T05:52:59Z
+loc:
+  Json:
+    code: 59914
+    comments: 0
+    blanks: 0
+    files: 237
+  JavaScript:
+    code: 16597
+    comments: 1882
+    blanks: 1313
+    files: 51
+  Sh:
+    code: 5180
+    comments: 628
+    blanks: 745
+    files: 87
+  Python:
+    code: 2248
+    comments: 70
+    blanks: 383
+    files: 14
+  Svg:
+    code: 1335
+    comments: 20
+    blanks: 5
+    files: 39
+  Css:
+    code: 1085
+    comments: 104
+    blanks: 190
+    files: 2
+  Html:
+    code: 913
+    comments: 7
+    blanks: 52
+    files: 2
+  TypeScript:
+    code: 111
+    comments: 17
+    blanks: 17
+    files: 3
+  Sql:
+    code: 44
+    comments: 14
+    blanks: 11
+    files: 1
+  Xml:
+    code: 4
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 62926
+    blanks: 24026
+    files: 642
+  Text:
+    code: 0
+    comments: 49
+    blanks: 5
+    files: 4
+total:
+  code: 112466
+  comments: 67755
+  blanks: 29207
+  files: 1083
+---
+
+---
